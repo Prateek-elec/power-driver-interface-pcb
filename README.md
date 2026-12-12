@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout T500" width="100%"/>
+<img src="docs/banner.png" alt="Power Driver Interface" width="100%"/>
 
-**T500: a 4-layer, ≈ 471 × 172 mm PCB layout with 649 parts and 406 nets, placed and routed in Siemens PADS Professional.**
+**High-current power driver and interface board. A 4-layer, ≈ 471 × 172 mm PCB layout with 649 parts and 406 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-4-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-649-3b82f6?style=for-the-badge)
