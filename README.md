@@ -129,6 +129,25 @@ The most-used width is **11.8 mil**. Both outer layers run mostly horizontal. Of
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Reference for high-current trace and pour sizing
+- Large board layout with mixed through-hole and SMD
+- Industrial driver / interface boards
+
+## FAQ
+
+<details><summary><b>How is high current handled?</b></summary>
+
+Wide traces and copper pours on the power stage, sized well beyond signal width.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **high current PCB layout** · **power driver board PCB** · **large PCB design PADS** · **copper pour power PCB** · **industrial interface PCB**.
+
+
 ## More layouts
 
 <table>
